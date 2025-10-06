@@ -1,0 +1,8 @@
+H:\IKTPM\SZL_gokart\SZL_gokart\bin\Debug\SZL_gokart.exe.config
+H:\IKTPM\SZL_gokart\SZL_gokart\bin\Debug\SZL_gokart.exe
+H:\IKTPM\SZL_gokart\SZL_gokart\bin\Debug\SZL_gokart.pdb
+H:\IKTPM\SZL_gokart\SZL_gokart\obj\Debug\SZL_gokart.csproj.AssemblyReference.cache
+H:\IKTPM\SZL_gokart\SZL_gokart\obj\Debug\SZL_gokart.csproj.CoreCompileInputs.cache
+H:\IKTPM\SZL_gokart\SZL_gokart\obj\Debug\SZL_gokart.exe
+H:\IKTPM\SZL_gokart\SZL_gokart\obj\Debug\SZL_gokart.pdb
+H:\IKTPM\SZL_gokart\SZL_gokart\obj\Debug\SZL_gokart.exe.config
